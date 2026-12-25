@@ -37,6 +37,16 @@ const consultingWork = [
         keywords: ["Web", "Payments", "Operations"],
         technologies: ["React", "ASP.Net", "Postgres", "Stripe"],
         projectUrl: "https://roast66coffee-frontend.onrender.com/",
+    },
+    {
+        id: "helpAfterAccident",
+        title: "Help After Accident",
+        clientType: "Startup",
+        description:
+            "A custom map layer showing car crash events in near real time.",
+        keywords: ["Web", "Scraping", "Data"],
+        technologies: ["Python", "NextJS", "Postgres"],
+        projectUrl: "https://heatmap.helpafteraccident.com/",
     }
 ];
 
